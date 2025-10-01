@@ -1,0 +1,11 @@
+<h1>{{ title }}</h1>
+
+    <!-- Property Binding -->
+    <img [src]="imageUrl" width="100">
+
+    <!-- Event Binding -->
+    <button (click)="toggle()">Toggle Image</button>
+
+    <!-- Two-way Binding -->
+    <input [(ngModel)]="username" placeholder="Enter your name">
+    <p>Welcome, {{ username }}</p>
